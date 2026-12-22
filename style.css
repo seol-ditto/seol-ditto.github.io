@@ -218,6 +218,7 @@ footer :focus-visible { outline-color: #ffb9c4; }
 
 /* PDF: A4와 같은 비율의 큰 종이에 그려 글자 크기를 화면과 비슷하게 유지 */
 h1 br.m { display: none; }
+h1 .hit { color: var(--red); }
 @media screen and (max-width: 800px) { h1 br.m { display: inline; } }
 .idea { grid-template-columns: repeat(3, 1fr); }
 .idea + .small { margin-top: 16px; }
