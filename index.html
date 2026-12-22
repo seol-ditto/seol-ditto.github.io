@@ -27,7 +27,7 @@
   <section class="hero">
     <div class="wrap">
       <p class="who"><b>김설아</b> 임상 현장을 아는 AI 헬스케어 개발자</p>
-      <h1>내일 올 환자 40명을<br>확인하는 데 4시간.<br>시트 한 장으로<br class="m"> 2.5시간까지 줄였습니다.</h1>
+      <h1>내일 올 환자 40명을<br class="m"> 확인하는 데 4시간.<br>시트 한 장으로<br class="m"> 2.5시간까지 줄였습니다.</h1>
       <p class="lead">
         <span>순환기내과에서 4년간 심전도를 읽고 임상시험 환자를 만났습니다.</span>
         <span>앱 사용법을 설명해 드리며, 설명이 필요 없는 화면을 만들고 싶어졌습니다.</span>
@@ -171,13 +171,17 @@
   <!-- 다른 프로젝트 -->
   <section id="others">
     <h2>다른 프로젝트</h2>
+    <h3 class="group">의료 현장의 문제를 푼 프로젝트</h3>
     <ul class="rows">
       <li><span class="when">2026.09</span><div><h3>임상시험 프리스크리닝 자동화</h3><p>병원에서 만든 시트에도 한계가 있었습니다. 심장초음파 결과지는 PDF라 붙여 넣을 수 없었습니다. 그래서 PDF를 올리면 AI가 검사 결과를 정리하고 임상시험 조건에 맞는지 판정하는 사이트를 만들었습니다. 수치는 규칙으로, 판독문은 LLM으로 판정하고, 애매한 환자는 사람이 보도록 보류합니다. 가상 환자 데이터로 만든 프로토타입입니다.</p></div><span class="tag">원티드 AI 해커톤</span></li>
+      <li><span class="when">2026.10</span><div><h3>욕창 멀티모달 관리 서비스 기획</h3><p>보호자나 요양보호사는 욕창을 봐도 얼마나 심각한지 판단하기 어렵습니다. 그래서 사진을 찍고 냄새, 열 같은 체크 항목에 답하면, 급한 정도를 알려 주고 가까운 요양병원과 이어 주는 서비스를 기획했습니다. 최종 판정은 의료인이 합니다. 팀원의 아이디어에서 출발했고, 저는 팀장으로 과제 정의와 목표 설정을 맡아 보고서와 발표를 완성했습니다. 주강사님과 조교님께 실용적이라는 평가를 받았습니다.</p></div><span class="tag">6인 팀장</span></li>
       <li><span class="when">2026.10 – 2026.11</span><div><h3>폐렴 환자 관리 백오피스</h3><p>해커톤에서 만든 폐렴 판정 모델을 FastAPI 서버로 옮겨, 의료진이 진료기록 옆에서 결과와 히트맵을 바로 보게 했습니다. 사진 한 장을 <b>평균 0.60초</b>에 판정합니다(목표 3초). 로그인과 권한 확인 코드를 먼저 만들어 팀에 공유하고, 회원·진료기록 API 4개를 개발했습니다.</p><p class="small">FastAPI, SQLAlchemy, MySQL, Alembic, PyTorch · <a href="https://github.com/seol-ditto/Oz_codingSchool" target="_blank" rel="noopener">GitHub 저장소</a></p></div><span class="tag">4인 팀장</span></li>
+    </ul>
+    <h3 class="group">데이터 분석과 오픈소스</h3>
+    <ul class="rows">
       <li><span class="when">2026.11</span><div><h3>유전체 변이 기반 암종 분류 모델</h3><p>암 환자의 유전자 변이 정보로 암의 종류를 분류하는 모델을 만들었습니다. 팀원들의 실험 코드를 PR로 검토하고 제출과 발표를 맡았습니다. 데이터 누수가 의심되는 라벨 교정은 점수가 오르더라도 쓰지 않기로 팀과 정했습니다.</p></div><span class="tag">DACON 해커톤 3인 팀장</span></li>
       <li><span class="when">2026.10</span><div><h3>흉부 X-ray 폐렴 분류 모델</h3><p>검증 점수와 리더보드 점수가 벌어진 이유를 추적해, 학습 사진에만 있던 검은 띠가 원인임을 찾았습니다. 폐 영역만 학습하도록 바꿔 점수를 <b>0.71에서 0.96</b>으로 올렸습니다.</p></div><span class="tag">DACON 해커톤 개인 2위</span></li>
       <li><span class="when">2026.10</span><div><h3>Feature-Sliced Design 공식 문서</h3><p>문서 사이트에 쓰는 Astro와 Starlight의 메이저 버전을 올리고, 이어진 빌드 오류를 해결했습니다.</p></div><a class="tag" href="https://github.com/feature-sliced/documentation/pull/987" target="_blank" rel="noopener">오픈소스 PR #987 머지</a></li>
-      <li><span class="when">2026.10</span><div><h3>욕창 멀티모달 관리 서비스 기획</h3><p>특성요인도, 데이터 수집성 평가표, 변수 정의서를 작성하고 팀원들의 초안을 모아 보고서와 발표를 완성했습니다.</p></div><span class="tag">6인 팀장</span></li>
       <li><span class="when">2026.09</span><div><h3>난임 임신 성공 예측 모델</h3><p>시술 과정 변수의 전처리를 맡았습니다. 설계한 파생변수 2개가 예측에 크게 작용한 변수 상위 5개에 들었습니다.</p></div><span class="tag">DACON 해커톤 팀 3위</span></li>
       <li><span class="when">2026.08</span><div><h3>흡연 여부 데이터 분석</h3><p>변수를 하나씩, 또 둘씩 짝지어 살펴보는 단변량·이변량 분석을 맡고, 팀원들의 발표 자료를 모아 정리했습니다.</p></div><span class="tag">4인 팀장</span></li>
     </ul>
