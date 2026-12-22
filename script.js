@@ -141,8 +141,15 @@ const sideLinks = [...document.querySelectorAll(".side a")];
 const sections = sideLinks.map((a) => document.querySelector(a.getAttribute("href")));
 
 function markCurrent() {
+  // 화면이 높아도 짧은 기술 구역을 건너뛰지 않는다.
+  const threshold = Math.min(innerHeight * 0.4, 220);
   let current = 0;
-  sections.forEach((sec, i) => { if (sec.getBoundingClientRect().top < innerHeight * 0.4) current = i; });
+  sections.forEach((sec, i) => { if (sec.getBoundingClientRect().top < threshold) current = i; });
+  if (Math.ceil(scrollY + innerHeight) >= document.documentElement.scrollHeight) {
+    const target = sideLinks.findIndex(a => a.hash === location.hash);
+    current = target >= 0 && sections[target].getBoundingClientRect().top >= 0
+      ? target : sections.length - 1;
+  }
   sideLinks.forEach((a, i) => {
     a.classList.toggle("on", i === current);
     if (i === current) a.setAttribute("aria-current", "true");
@@ -150,4 +157,6 @@ function markCurrent() {
   });
 }
 addEventListener("scroll", markCurrent, { passive: true });
+addEventListener("resize", markCurrent);
+addEventListener("hashchange", markCurrent);
 markCurrent();
