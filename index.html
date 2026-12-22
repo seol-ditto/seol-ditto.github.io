@@ -14,8 +14,8 @@
   <div class="wrap top-in">
     <a class="brand" href="#home">김설아</a>
     <nav aria-label="주요 메뉴">
-      <a href="#skills">기술</a>
       <a href="#projects">프로젝트</a>
+      <a href="#skills">기술</a>
       <a href="#career">경력</a>
       <a href="#contact">연락처</a>
     </nav>
@@ -27,14 +27,11 @@
   <section class="hero">
     <div class="wrap">
       <p class="who"><b>김설아</b> 임상 현장을 아는 AI 헬스케어 개발자</p>
-      <h1>병원에서 4년 일했고,<br>지금은 의료 서비스를 만듭니다.</h1>
+      <h1>시트 한 장으로 하루 4시간 일을<br>2.5시간으로 줄였습니다.<br>이제는 서비스를 만듭니다.</h1>
       <p class="lead">
-        <span>일하는 방식을 바꿔서 실제로 빨라졌다고 느낄 때가 가장 좋습니다.</span>
-        <span>CRC 때는 직접 만든 시트로 환자 선별 시간을 <b>약&nbsp;38%</b> 줄였습니다(약&nbsp;4시간 → 2.5시간).</span>
-        <span>이렇게 현장의 불편함을 개선할 수 있는 서비스를 개발하기 위해 부트캠프를 선택했습니다.</span>
-        <span>그곳에서 팀장을 다섯&nbsp;번 맡았습니다.</span>
-        <span>지금은 약이 많은 환자가 헷갈리지 않도록, 여러 병원의 약을 한 시간표로 합쳐 주는 서비스를 만들고 있습니다.</span>
-        <span>그 서비스에서 화면을 주로 맡아 글자 크기, 버튼, 여백의 기준을 정했습니다.</span>
+        <span>순환기내과에서 4년간 심전도를 읽고 임상시험 환자를 만났습니다.</span>
+        <span>앱 사용법을 설명해 드리며, 설명이 필요 없는 화면을 만들고 싶어졌습니다.</span>
+        <span>지금은 여러 병원의 약을 한 시간표로 합쳐 주는 다올을 만들고 있습니다.</span>
       </p>
       <p class="links"><a href="#projects">프로젝트 보기</a><a href="https://github.com/seol-ditto" target="_blank" rel="noopener">GitHub</a><a href="mailto:seol.ditto@gmail.com">seol.ditto@gmail.com</a><a class="pdf" href="portfolio.pdf">PDF로 보기</a></p>
     </div>
@@ -55,26 +52,14 @@
 
   <div class="layout wrap">
     <aside class="side"><nav aria-label="페이지 목차">
-      <a href="#skills">기술</a>
       <a href="#projects">대표 프로젝트</a>
       <a href="#others">다른 프로젝트</a>
+      <a href="#skills">기술</a>
       <a href="#career">경력</a>
       <a href="#edu">교육과 자격</a>
       <a href="#contact">연락처</a>
     </nav></aside>
     <div class="content">
-
-  <!-- 기술 -->
-  <section id="skills">
-    <h2>기술</h2>
-    <div class="groups">
-      <div><h3>프론트엔드</h3><p>React, TypeScript, Tailwind CSS, JavaScript, HTML/CSS</p><p class="small">React와 TypeScript는 다올에서 사용</p></div>
-      <div><h3>백엔드</h3><p>Python, FastAPI, SQL, MySQL, SQLAlchemy</p><p class="small">익히는 중: PostgreSQL, Redis</p></div>
-      <div><h3>데이터와 AI</h3><p>pandas, scikit-learn, PyTorch, Claude API</p></div>
-      <div><h3>협업과 도구</h3><p>Git/GitHub, Docker</p><p class="small">익히는 중: AWS</p></div>
-    </div>
-    <p class="small">구현할 때 AI 코딩 도구를 함께 쓰고, 결과는 직접 실행해 확인합니다.</p>
-  </section>
 
   <!-- 대표 프로젝트 -->
   <section id="projects">
@@ -98,6 +83,32 @@
         <div><dt>성과</dt><dd>11월 16일에 시작해 <b>12월 9일 첫 배포</b>를 마쳤습니다. 팀 PR 290개 중 <b>167개</b>를 제가 병합했습니다.</dd></div>
       </dl>
 
+      <h4>화면을 이렇게 고쳤습니다</h4>
+      <div class="ba ba-pc">
+        <figure><img src="images/pc-old.jpg" width="1600" height="1000" alt="고치기 전 PC 홈 화면. 휴대폰 크기의 화면이 가운데에 있고 양옆이 비어 있다"><figcaption><b>전</b> PC에서도 휴대폰 크기의 화면이 가운데에만 떴습니다. 약 목록을 보려면 아래로 내려야 했습니다.</figcaption></figure>
+        <figure><img src="images/pc-new.jpg" width="1600" height="1000" alt="고친 뒤 PC 홈 화면. 왼쪽에 메뉴, 가운데에 약통, 오른쪽에 약 목록이 있다"><figcaption><b>후</b> 메뉴를 왼쪽에 세우고 약통과 약 목록을 나란히 두었습니다. 지금 먹을 약이 한 화면에 보입니다.</figcaption></figure>
+      </div>
+      <div class="ba ba-phone">
+        <figure><img src="images/home-old.jpg" width="601" height="1300" alt="11월 홈 화면. 동그란 상담 버튼이 먹었어요 버튼의 오른쪽 끝을 가린다"><figcaption><b>전</b> 11월 26일</figcaption></figure>
+        <figure><img src="images/home-new.jpg" width="601" height="1300" alt="12월 홈 화면. 상담이 하단 탭으로 옮겨졌다"><figcaption><b>후</b> 12월 22일</figcaption></figure>
+        <ul class="did">
+          <li>떠 있던 상담 버튼이 복약을 체크하는 ‘먹었어요’ 버튼의 끝을 가렸습니다. 상담을 하단 탭으로 옮겨 겹치지 않게 했습니다.</li>
+          <li>요일 줄에서는 고른 날만 조금 커지고, 오늘 아래에는 작은 점을 찍어 구분했습니다.</li>
+          <li>처음에는 고른 날을 진한 초록 테두리로 바꾸고 제목도 깜빡이게 했습니다. 같은 날 다시 보고 깜빡임을 빼고 테두리도 되돌렸습니다.</li>
+        </ul>
+      </div>
+      <p class="small">모두 예시 데이터로 띄운 화면입니다.</p>
+
+      <h4>화면을 이렇게 설계했습니다</h4>
+      <p class="why">임상시험에 참여한 환자분들께 앱을 설치해 드리면서, 글씨가 작으면 보기 어렵다는 말을 자주 들었습니다. 사용법을 직접 설명하다 보니 설명 없이도 알 수 있는 화면이 중요하다고 느꼈습니다. 그 경험을 다올의 화면 기준에 담았습니다.</p>
+      <dl class="design">
+        <div><dt>크게 보이고 쉽게 눌리게</dt><dd>본문은 16px 이상, 주요 버튼은 48×48px 이상으로 정했습니다. 버튼 사이는 8px 이상 띄웠습니다.</dd></div>
+        <div><dt>색을 구분하지 못해도 알 수 있게</dt><dd>복약 상태를 색과 함께 체크 표시, 개수, ‘시간 지남’ 같은 문구로 보여 줍니다.</dd></div>
+        <div><dt>어느 화면에서나 같은 모양으로</dt><dd>여백은 8·16·24px만 쓰고, 공통 색상은 17개로 정리해 디자인 시스템 문서로 남겼습니다.</dd></div>
+        <div><dt>움직임은 뜻이 있을 때만</dt><dd>약통은 복용 시간대를 옮길 때만 돌립니다. 날짜를 옮길 때도 돌면 약을 먹은 것으로 헷갈릴 수 있어 멈춰 두었습니다.</dd></div>
+      </dl>
+
+      <h4>주요 화면</h4>
       <div class="phones">
         <figure><img src="images/daol-home.webp" width="640" height="1385" alt="다올 홈 화면. 원형 약통과 하루 네 번의 복용 상태가 보인다"><figcaption>홈. 약을 다 먹으면 꽃이 핍니다</figcaption></figure>
         <figure><img src="images/daol-register.webp" width="640" height="1385" alt="다올 처방 등록 화면. 촬영 안내와 카메라 버튼이 있다"><figcaption>처방 등록. 촬영 방법을 먼저 안내합니다</figcaption></figure>
@@ -120,31 +131,6 @@
         <li>홈, 처방 인식 확인, 챗봇, 내 화단 화면을 React와 TypeScript로 개발했습니다. 프론트엔드 커밋의 <b>약 83%</b>를 작성했습니다(212개 중 176개, 2026년 12월 23일 기준).</li>
         <li>커밋과 푸시 전에 코드 검사가 돌도록 설정하고, 팀 문서와 협업 규칙을 관리했습니다.</li>
       </ul>
-
-      <h4>화면을 이렇게 설계했습니다</h4>
-      <p class="why">임상시험에 참여한 환자분들께 앱을 설치해 드리면서, 글씨가 작으면 보기 어렵다는 말을 자주 들었습니다. 사용법을 직접 설명하다 보니 설명 없이도 알 수 있는 화면이 중요하다고 느꼈습니다. 그 경험을 다올의 화면 기준에 담았습니다.</p>
-      <dl class="design">
-        <div><dt>크게 보이고 쉽게 눌리게</dt><dd>본문은 16px 이상, 주요 버튼은 48×48px 이상으로 정했습니다. 버튼 사이는 8px 이상 띄웠습니다.</dd></div>
-        <div><dt>색을 구분하지 못해도 알 수 있게</dt><dd>복약 상태를 색과 함께 체크 표시, 개수, ‘시간 지남’ 같은 문구로 보여 줍니다.</dd></div>
-        <div><dt>어느 화면에서나 같은 모양으로</dt><dd>여백은 8·16·24px만 쓰고, 공통 색상은 17개로 정리해 디자인 시스템 문서로 남겼습니다.</dd></div>
-        <div><dt>움직임은 뜻이 있을 때만</dt><dd>약통은 복용 시간대를 옮길 때만 돌립니다. 날짜를 옮길 때도 돌면 약을 먹은 것으로 헷갈릴 수 있어 멈춰 두었습니다.</dd></div>
-      </dl>
-
-      <h4>화면을 이렇게 고쳤습니다</h4>
-      <div class="ba ba-pc">
-        <figure><img src="images/pc-old.jpg" width="1600" height="1000" alt="고치기 전 PC 홈 화면. 휴대폰 크기의 화면이 가운데에 있고 양옆이 비어 있다"><figcaption><b>전</b> PC에서도 휴대폰 크기의 화면이 가운데에만 떴습니다. 약 목록을 보려면 아래로 내려야 했습니다.</figcaption></figure>
-        <figure><img src="images/pc-new.jpg" width="1600" height="1000" alt="고친 뒤 PC 홈 화면. 왼쪽에 메뉴, 가운데에 약통, 오른쪽에 약 목록이 있다"><figcaption><b>후</b> 메뉴를 왼쪽에 세우고 약통과 약 목록을 나란히 두었습니다. 지금 먹을 약이 한 화면에 보입니다.</figcaption></figure>
-      </div>
-      <div class="ba ba-phone">
-        <figure><img src="images/home-old.jpg" width="601" height="1300" alt="11월 홈 화면. 동그란 상담 버튼이 먹었어요 버튼의 오른쪽 끝을 가린다"><figcaption><b>전</b> 11월 26일</figcaption></figure>
-        <figure><img src="images/home-new.jpg" width="601" height="1300" alt="12월 홈 화면. 상담이 하단 탭으로 옮겨졌다"><figcaption><b>후</b> 12월 22일</figcaption></figure>
-        <ul class="did">
-          <li>떠 있던 상담 버튼이 복약을 체크하는 ‘먹었어요’ 버튼의 끝을 가렸습니다. 상담을 하단 탭으로 옮겨 겹치지 않게 했습니다.</li>
-          <li>요일 줄에서는 고른 날만 조금 커지고, 오늘 아래에는 작은 점을 찍어 구분했습니다.</li>
-          <li>처음에는 고른 날을 진한 초록 테두리로 바꾸고 제목도 깜빡이게 했습니다. 같은 날 다시 보고 깜빡임을 빼고 테두리도 되돌렸습니다.</li>
-        </ul>
-      </div>
-      <p class="small">모두 예시 데이터로 띄운 화면입니다.</p>
 
       <h4>개발하며 해결한 문제</h4>
       <div class="solve">
@@ -187,6 +173,18 @@
       <li><span class="when">2026.09</span><div><h3>난임 임신 성공 예측 모델</h3><p>시술 과정 변수의 전처리를 맡았습니다. 설계한 파생변수 2개가 예측에 크게 작용한 변수 상위 5개에 들었습니다.</p></div><span class="tag">DACON 해커톤 팀 3위</span></li>
       <li><span class="when">2026.08</span><div><h3>흡연 여부 데이터 분석</h3><p>변수를 하나씩, 또 둘씩 짝지어 살펴보는 단변량·이변량 분석을 맡고, 팀원들의 발표 자료를 모아 정리했습니다.</p></div><span class="tag">4인 팀장</span></li>
     </ul>
+  </section>
+
+  <!-- 기술 -->
+  <section id="skills">
+    <h2>기술</h2>
+    <div class="groups">
+      <div><h3>프론트엔드</h3><p>React, TypeScript, Tailwind CSS, JavaScript, HTML/CSS</p><p class="small">React와 TypeScript는 다올에서 사용</p></div>
+      <div><h3>백엔드</h3><p>Python, FastAPI, SQL, MySQL, SQLAlchemy</p><p class="small">익히는 중: PostgreSQL, Redis</p></div>
+      <div><h3>데이터와 AI</h3><p>pandas, scikit-learn, PyTorch, Claude API</p></div>
+      <div><h3>협업과 도구</h3><p>Git/GitHub, Docker</p><p class="small">익히는 중: AWS</p></div>
+    </div>
+    <p class="small">구현할 때 AI 코딩 도구를 함께 쓰고, 결과는 직접 실행해 확인합니다.</p>
   </section>
 
   <!-- 경력 -->
