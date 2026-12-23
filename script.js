@@ -38,7 +38,7 @@ function draw() {
 
   for (let i = 0; i < count; i++) {
     const x = i * gap + 77;
-    if (x > width - 24) break;
+    if (x > width - 24 || (window.matchMedia("print").matches && x > 640)) break;
     if (i !== WRONG) addMark("QRS", x);
     else if (isFixed) addMark("QRS", x, "fixed");
     else addMark("P", x, "wrong");

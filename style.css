@@ -57,6 +57,7 @@ h1 { font-size: clamp(29px, 4.6vw, 54px); line-height: 1.55; letter-spacing: -0.
 .mark.wrong { top: 8px; min-width: 48px; min-height: 48px; font-size: 18px; color: var(--paper); background: var(--red); cursor: pointer; }
 .mark.wrong:hover { background: var(--ink); }
 .mark.fixed { color: var(--paper); background: var(--ink); }
+.made { margin-top: 20px; }
 .strip-story { max-width: 940px; margin-top: 8px; }
 .strip-note { padding-top: 14px; font-size: 16px; color: var(--sub); }
 .strip-fact { margin-top: 4px; font-size: 18px; }
@@ -353,3 +354,37 @@ thead { background: var(--band); }
   h2, h3, h4, .case-head, .why { break-after: avoid; }
   figure, details, .design > div, .rows > li, .focus, .psr, .phones, .ba, table, .flow, footer { break-inside: avoid; }
 }
+
+.refs,.by {color:var(--sub);font-size:.88em;margin:12px 0 22px}
+.refs a {white-space:nowrap}
+.note,#others .work {margin-top:15px}
+#others .group{margin-top:28px}
+#others .by{margin:0 0 10px;color:var(--red);font-weight:bold}
+#debug .flow{margin:12px 0 16px}
+#debug th:first-child {width:20%}
+#docs .timing th:last-child{width:18%}
+@media print{
+@page{size:A4;margin:16mm 15mm 17mm;@top-left{content:"김설아     /     AI 헬스케어 개발자";font: bold 9pt "Plex KR";color:#565d78}@bottom-left{content:"seol.ditto@gmail.com      ·      github.com/seol-ditto";font:9pt "Plex LA";color:#565d78}@bottom-right{content:counter(page)"    /    "counter(pages);font:bold 9pt "Plex LA";color:#1c2340}}
+.webextra,.hero .links,.hero .who{display:none}
+body{font-size:10.3pt;line-height:1.54}
+.hero{padding:0}
+.strip{height:160px;margin:18px auto 8px}
+.strip svg{top:-41px}
+.strip-fact{margin-top:7px}
+.refs{font-size:9pt;margin:10px 0}
+#others .group{margin-top:18px}
+#others .work{margin-top:10px}
+#screens .phones{max-width:590px;margin:16px auto 8px}
+#screens .small{text-align:center}
+#screens .ba-phone{grid-template-columns:122px 122px 1fr}
+#screens .did{font-size:10pt}
+#docs summary{font-size:11.4pt}
+#docs .timing th:first-child{width:22%}
+#docs .timing{font-size:9.7pt}
+}
+.cases tr:nth-child(2) td:last-child{color:var(--ink)}
+@media screen{.printonly{display:none}}
+@media print{#docs .solve details p{padding-bottom:10px} #docs summary{padding-top:16px;padding-bottom:12px} #debug .work>div{padding:11px 0} #debug td{padding:10px} #debug .note{margin-top:19px} #debug .refs{margin-top:16px} #debug h4:not(:first-child){margin-top:25px}}
+@media screen and (min-width:801px){h1{font-size:clamp(30px,3.87vw,47px)}}
+@media screen and (max-width:800px){h1{font-size:clamp(21px,6vw,36px)}}
+@media print{h1{font-size:22pt} .strip{margin:12px auto 6px} #projects{padding-top:16px} #projects>.case>.work>div{padding:6px 0} .lead{margin-top:7px} .psr{padding:10px 0}#debug .work>div{padding:9px 0} #debug td{padding:7px 10px} #docs .solve details p{padding-bottom:7px} #docs summary{padding-top:13px;padding-bottom:10px} }
